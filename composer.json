@@ -1,0 +1,23 @@
+{
+	"name": "mcp/wp-bridge",
+	"description": "WordPress MCP Bridge",
+	"type": "project",
+	"require": {},
+	"require-dev": {
+		"phpunit/phpunit": "^10.5",
+		"brain/monkey": "^2.6"
+	},
+	"autoload": {
+		"psr-4": {
+			"MCP_WP_Bridge\\": "wp-mcp-bridge/includes/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"MCP_WP_Bridge_Tests\\": "tests/"
+		}
+	},
+	"scripts": {
+		"test": "phpunit"
+	}
+}

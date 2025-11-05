@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="tests/bootstrap.php" colors="true" cacheResult="false">
+	<testsuites>
+		<testsuite name="MCP WP Bridge Tests">
+			<directory>tests</directory>
+		</testsuite>
+	</testsuites>
+	<source>
+		<include>
+			<directory suffix=".php">wp-mcp-bridge/includes</directory>
+		</include>
+	</source>
+</phpunit>
